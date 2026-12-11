@@ -8,6 +8,15 @@ FF-ProCams is a feed-forward Gaussian splatting framework for projector-camera s
 - This repository currently releases the Blender-based synthetic data generation pipeline used by FF-ProCams.
 - The training code, pretrained models, and dataset links will be released in future updates.
 
+## Novel-View Rendering
+
+<p align="center">
+  <img src="assets/showcase.gif" width="100%" alt="Novel-view renderings across diverse geometries and materials">
+</p>
+
+Novel-view renderings across diverse geometries and materials at
+**256 × 256 resolution per scene**.
+
 ## Qualitative Results at 256 × 256
 
 <p align="center">
