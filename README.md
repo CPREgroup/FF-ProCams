@@ -11,7 +11,7 @@ FF-ProCams is a feed-forward Gaussian splatting framework for projector-camera s
 ## Novel-View Rendering
 
 <p align="center">
-  <img src="assets/showcase.gif" width="100%" alt="Novel-view renderings across diverse geometries and materials">
+  <img src="assets/showcase.gif?v=c203130" width="100%" alt="Novel-view renderings across diverse geometries and materials">
 </p>
 
 Novel-view renderings across diverse geometries and materials at
